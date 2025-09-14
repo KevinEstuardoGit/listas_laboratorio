@@ -1,0 +1,16 @@
+# Ignorar configuración sensible
+bd.config.php
+
+# Ignorar dependencias de Composer
+/vendor/
+
+# Ignorar logs y cachés
+*.log
+*.cache
+
+# Ignorar archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar entorno local
+.env
